@@ -1,0 +1,34 @@
+
+
+# My Personal Website
+
+A small **Node.js** web application created for the **Dynamic Web Development** coursework.  
+This project is a simple personal webpage built with **HTML**, **CSS**, and **JavaScript**, served using an **Express.js** web server.  
+It demonstrates how to create and serve a dynamic website using Node.js and Express.
+
+---
+
+## Technologies Used
+
+- **HTML** – for structuring the webpage (`index.html`)
+- **CSS** – for styling the page (`styles.css`)
+- **JavaScript** – for adding interactivity (`script.js`)
+- **Node.js** – to run the backend server (`index.js`)
+- **Express.js** – to handle routing and serve static content
+
+---
+
+## How to Install and Run Locally
+
+### 1. Clone the Repository
+
+git clone https://github.com/HussainSaim/04_express_33791264.git
+cd 04_express_33791264
+
+#### 2. How to Run
+
+Use the npm install command to install dependcies 
+Run the website using "node index.js"
+Open the webiste in your browser with http://localhost:8000
+
+
